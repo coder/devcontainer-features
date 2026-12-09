@@ -137,7 +137,7 @@ if [[ -f "$GITHUBAUTHTOKENFILE" ]]; then
     export GITHUB_TOKEN="\$(<"$GITHUBAUTHTOKENFILE")"
 fi
 
-code-server "\${FLAGS[@]}" "$CODE_SERVER_WORKSPACE" >"$LOGFILE" 2>&1
+code-server "\${FLAGS[@]}" "$CODE_SERVER_WORKSPACE" >"$LOGFILE" 2>&1 &
 EOF
 
 chmod +x /usr/local/bin/code-server-entrypoint
